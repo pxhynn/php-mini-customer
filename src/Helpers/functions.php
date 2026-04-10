@@ -31,3 +31,12 @@ function getVIPCustomers(array $customers): array
         return $customer['points'] > 100;
     }));
 }
+
+function sortCustomersByPoints(array $customers): array
+{
+    // Dùng usort để tự định nghĩa cách sắp xếp mảng
+    usort($customers, function ($a, $b) {
+        return $b['points'] - $a['points'];
+    });
+    return $customers;
+}
