@@ -10,3 +10,4 @@
         <li><a href="/customers.php">View Customers</a></li>
     </ul>
 </body>
+// commit 2
